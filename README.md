@@ -377,7 +377,6 @@ MIT License
 Built by Sucharitha Reddy Gaddam
 
 - GitHub: https://github.com/sucharitha1812
-- LinkedIn: Add your LinkedIn profile link here
 
 ---
 
