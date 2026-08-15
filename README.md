@@ -366,20 +366,6 @@ FRONTEND_URL=http://localhost:5173
 
 ---
 
-## 📄 License
-
-MIT License
-
----
-
-## 👨‍💻 Author
-
-Built by Sucharitha Reddy Gaddam
-
-- GitHub: https://github.com/sucharitha1812
-
----
-
 ## ✅ Conclusion
 
 This project demonstrates how Retrieval-Augmented Generation can transform traditional document search into an intelligent AI-powered experience.
